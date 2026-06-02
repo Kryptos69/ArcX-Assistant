@@ -1,0 +1,35 @@
+﻿﻿{
+  "manifest_version": 3,
+  "name": "ArcX-Assistant",
+  "version": "1.0.0",
+  "description": "A privacy-focused Chrome extension designed to enhance your experience on the Arc Community platform.",
+  "permissions": [
+    "storage",
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "https://community.arc.io/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://community.arc.io/*"],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ],
+  "action": {
+    "default_title": "ArcX-Assistant",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "128": "icon.jpg"
+    }
+  },
+  "icons": {
+    "16": "icon.jpg",
+    "48": "icon.jpg",
+    "128": "icon.jpg"
+  }
+}

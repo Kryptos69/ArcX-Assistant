@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>ArcX-Assistant</title>
+  <style>
+    :root {
+      --bg-color: #0d0f12;
+      --card-bg: #16191e;
+      --text-main: #ffffff;
+      --text-muted: #8b949e;
+      --accent: #4df3a3;
+      --accent-glow: rgba(77, 243, 163, 0.25);
+      --border-color: rgba(255, 255, 255, 0.08);
+    }
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-color);
+      color: var(--text-main);
+      width: 260px;
+      display: flex;
+      flex-direction: column;
+    }
+    .header {
+      padding: 16px 20px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      background: linear-gradient(180deg, rgba(255,255,255,0.03) 0%, transparent 100%);
+    }
+    .header-icon {
+      display: flex;
+      align-items: center;
+    }
+    .rickroll-gif {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+      object-fit: cover;
+    }
+    .header-title {
+      font-size: 14px;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+    }
+    .creator-section {
+      margin: 20px 20px 12px;
+      padding: 10px 14px;
+      background: rgba(255, 255, 255, 0.02);
+      border: 1px solid var(--border-color);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+    .creator-link {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      color: #e7e9ea;
+      text-decoration: none;
+      font-weight: 600;
+      transition: opacity 0.2s ease;
+    }
+    .creator-link:hover {
+      opacity: 0.7;
+    }
+    .x-logo {
+      width: 12px;
+      height: 12px;
+    }
+    .footer {
+      padding: 16px 20px;
+      border-top: 1px solid var(--border-color);
+    }
+    .reset-button {
+      width: 100%;
+      box-sizing: border-box;
+      background-color: transparent;
+      border: 1px solid rgba(255, 82, 82, 0.3);
+      color: #ff6b6b;
+      padding: 10px 12px;
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      border-radius: 6px;
+      cursor: pointer;
+      text-align: center;
+      transition: all 0.2s ease;
+    }
+    .reset-button:hover {
+      background-color: rgba(255, 82, 82, 0.08);
+      border-color: rgba(255, 82, 82, 0.6);
+      color: #ff8989;
+    }
+    .reset-button:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <span class="header-icon">
+      <a href="https://www.youtube.com/watch?v=dQw4w9WgXcQ" target="_blank" title="Do not click this.">
+        <img src="https://media.tenor.com/x8v1oNUOmg4AAAAC/rickroll-roll.gif" alt="Rickroll" class="rickroll-gif">
+      </a>
+    </span>
+    <span class="header-title">ArcX-Assistant</span>
+  </div>
+  <div class="creator-section">
+    <span>Creator:</span>
+    <a href="https://x.com/KryptosOx" target="_blank" class="creator-link">
+      <svg class="x-logo" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.005 3.824H5.032z"></path></svg>
+      @KryptosOx
+    </a>
+  </div>
+  <div class="footer">
+    <div id="reset-button" class="reset-button">Clear Watched History</div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>
