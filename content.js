@@ -1,4 +1,4 @@
-﻿// content.js - Simplified Profile Scraper
+// content.js - Simplified Profile Scraper
 
 let watchedUrls = new Map(); // Use a Map to store slug -> fullUrl
 let consumptionTimer = null;
