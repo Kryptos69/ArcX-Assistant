@@ -1,2 +1,2 @@
-﻿// background.js - Simplified Minimal Worker
+// background.js - Simplified Minimal Worker
 console.log("[ArcX-Assistant] Running in lightweight mode.");
